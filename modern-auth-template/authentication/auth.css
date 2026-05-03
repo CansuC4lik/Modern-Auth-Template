@@ -1,0 +1,77 @@
+body{
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+    font-family: 'Noto Sans', sans-serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#auth-form{
+    width: 300px;
+    padding: 20px;
+    background-color: whitesmoke;
+    border-radius: 4px;
+    font-size: 13px;
+}
+#auth-form h1{
+    color: #0f2027;
+    text-align: center;
+}
+
+#auth-form button{
+    padding: 10px;
+    margin-top: 10px;
+    width: 100%;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 39, 178);
+    border: none;
+    border-radius: 4px;
+}
+
+#auth-form button:hover{
+    background-color: #5162ff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.auth-links {
+    text-align: center;
+    margin-top: 20px;
+    width: 100%;
+}
+
+.input-control{
+    display: flex;
+    width: 250px;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.input-control input{
+    border: 2px solid #f0f0f0;
+    border-radius: 4px;
+    display: block;
+    font-size: 12px;
+    padding: 10px;
+    width: 100%;
+}
+
+.input-control input:focus {
+    outline: 0;
+
+}
+
+.input-control.success input {
+    border-color: #2c5364;
+}
+
+.input-control.error input {
+    border-color: #ff0000;
+}
+.input-control .error {
+    color: #ff0000;
+    font-size: 9px;
+    height: 13px;
+}

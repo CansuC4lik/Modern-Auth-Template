@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script>
+        const supabaseUrl = 'YOUR_SUPABASE_URL_HERE';
+        const supabaseKey = 'YOUR_SUPABASE_KEY_HERE';
+        window.supabase = supabase.createClient(supabaseUrl, supabaseKey);
+    </script>
+    <link rel="stylesheet" href="auth.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Mozilla+Text:wght@200..700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=SN+Pro:ital,wght@0,200..900;1,200..900&family=Varela+Round&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="auth-form">
+    <form id="login-form" class="auth-form">
+        <h1>Login</h1>
+        <div class="input-control">
+            <input type="email" id="mail" placeholder="Your Email">
+        <div class="error"></div>
+        </div>
+        <div class="input-control">
+            <input type="password" id="password" placeholder="Password">
+            <div class="error"></div>
+        </div>
+        <div class="remember-forgot">
+            <label>
+                <input type="checkbox" id="rememberbox"> Remember me
+            </label>
+            <a href="forgot.html">Forgot Password?</a>
+        </div>
+        <button type="submit">Login</button>
+        <div class="register-container">
+            <p>Don't have an account?<a href="register.html" class="register-link">Register</a></p>
+        </div>
+    </form>
+    </div>
+    <script src="login.js"></script>
+</body>
+</html>
